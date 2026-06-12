@@ -1,0 +1,14 @@
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\bin\Debug\net8.0\Printer.exe
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\bin\Debug\net8.0\Printer.deps.json
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\bin\Debug\net8.0\Printer.runtimeconfig.json
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\bin\Debug\net8.0\Printer.dll
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\bin\Debug\net8.0\Printer.pdb
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\Printer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\Printer.AssemblyInfoInputs.cache
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\Printer.AssemblyInfo.cs
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\Printer.csproj.CoreCompileInputs.cache
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\Printer.dll
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\refint\Printer.dll
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\Printer.pdb
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\Printer.genruntimeconfig.cache
+C:\Users\radzi.DESKTOP-N5M071N\Desktop\cw7\Printer\obj\Debug\net8.0\ref\Printer.dll
